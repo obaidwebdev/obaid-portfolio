@@ -1,0 +1,303 @@
+/* ============================================
+   GLOBAL RESPONSIVE FIXES (All Pages)
+   ============================================ */
+
+/* Tablet & Mobile Layout (1024px and below) */
+@media (max-width: 1024px) {
+
+    /* Header adjustments */
+    .site-header {
+        padding: 16px 24px 0;
+    }
+
+    .navigation a {
+        padding: 10px 14px;
+        font-size: 0.85rem;
+    }
+
+    .header-btn {
+        padding: 11px 20px;
+        font-size: 0.85rem;
+    }
+
+    /* Section Paddings */
+    .hero,
+    .services-hero,
+    .portfolio-hero,
+    .about-hero,
+    .contact-hero {
+        padding: 110px 0 80px !important;
+    }
+
+    .services-overview,
+    .featured-work,
+    .development-process,
+    .why-work,
+    .portfolio-projects,
+    .portfolio-capabilities,
+    .about-introduction,
+    .about-specialties,
+    .about-skills,
+    .about-approach,
+    .contact-section {
+        padding: 80px 0 !important;
+    }
+
+    /* Grids: 4 col -> 2 col */
+    .services-grid,
+    .projects-grid,
+    .process-grid,
+    .specialties-grid,
+    .approach-grid,
+    .capabilities-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 20px;
+    }
+
+    /* Contact Grid */
+    .contact-grid {
+        grid-template-columns: 1fr !important;
+        gap: 40px;
+    }
+
+    .process-grid::before {
+        display: none;
+        /* Connecting line hide on tablet */
+    }
+}
+
+
+/* Mobile Layout (768px and below) */
+@media (max-width: 768px) {
+
+    /* Header Fix */
+    .site-header {
+        padding: 12px 16px 0 !important;
+    }
+
+    .site-header .container {
+        padding: 10px 10px 10px 20px !important;
+        gap: 12px !important;
+        border-radius: 60px !important;
+    }
+
+    .navigation,
+    .header-btn {
+        display: none !important;
+        /* Hide desktop nav */
+    }
+
+    .menu-toggle {
+        display: flex !important;
+        /* Show Hamburger */
+    }
+
+    .logo {
+        font-size: 1.35rem !important;
+    }
+
+    .logo span {
+        font-size: 1.55rem !important;
+    }
+
+    /* Hero Section Paddings */
+    .hero,
+    .services-hero,
+    .portfolio-hero,
+    .about-hero,
+    .contact-hero {
+        padding: 100px 0 60px !important;
+        /* Top padding badha di taake header fixed ho toh text na chhupe */
+    }
+
+    .hero h1,
+    .services-hero h1,
+    .portfolio-hero h1,
+    .about-hero h1,
+    .contact-hero h1 {
+        font-size: 2.2rem !important;
+        letter-spacing: -0.8px !important;
+    }
+
+    .hero p,
+    .services-hero p,
+    .portfolio-hero p,
+    .about-hero p,
+    .contact-hero p {
+        font-size: 1rem !important;
+    }
+
+    /* Section Headings */
+    .section-heading h2,
+    .section-heading h2 {
+        font-size: 1.8rem !important;
+        letter-spacing: -0.6px !important;
+    }
+
+    .section-heading p {
+        font-size: 0.95rem !important;
+    }
+
+    /* Grids: 2 col -> 1 col */
+    .services-grid,
+    .projects-grid,
+    .process-grid,
+    .specialties-grid,
+    .approach-grid,
+    .capabilities-grid,
+    .additional-services-grid,
+    .benefits-grid,
+    .skills-grid,
+    .form-row {
+        grid-template-columns: 1fr !important;
+        gap: 16px !important;
+    }
+
+    /* Cards Padding */
+    .service-card,
+    .project-card,
+    .process-card,
+    .specialty-card,
+    .approach-card,
+    .capability-card,
+    .additional-service-card,
+    .benefit-card,
+    .skill-category,
+    .cta-content {
+        padding: 24px 20px !important;
+        border-radius: 20px !important;
+    }
+
+    /* Buttons */
+    .hero-actions,
+    .cta-actions,
+    .services-hero .hero-actions {
+        flex-direction: column !important;
+        width: 100% !important;
+    }
+
+    .primary-btn,
+    .secondary-btn,
+    .btn-primary,
+    .btn-secondary,
+    .header-btn,
+    .section-footer a {
+        width: 100% !important;
+        justify-content: center !important;
+        padding: 14px 24px !important;
+        font-size: 0.95rem !important;
+    }
+
+    /* Contact Form */
+    .contact-form-wrapper {
+        padding: 30px 20px !important;
+        border-radius: 24px !important;
+    }
+
+    .form-heading {
+        text-align: center;
+    }
+
+    /* Mobile Nav Fix */
+    .mobile-navigation {
+        margin: 10px 0 0 !important;
+        padding: 12px !important;
+        border-radius: 24px !important;
+    }
+}
+
+
+/* Small Mobile (480px and below) */
+@media (max-width: 480px) {
+
+    /* Header Fix */
+    .site-header {
+        padding: 10px 12px 0 !important;
+    }
+
+    .site-header .container {
+        padding: 8px 8px 8px 16px !important;
+    }
+
+    .logo {
+        font-size: 1.25rem !important;
+    }
+
+    .logo span {
+        font-size: 1.4rem !important;
+    }
+
+    .menu-toggle {
+        width: 40px !important;
+        height: 40px !important;
+        padding: 9px !important;
+    }
+
+    /* Container padding */
+    .hero .container,
+    .services-overview .container,
+    .featured-work .container,
+    .development-process .container,
+    .why-work .container,
+    .contact-cta .container,
+    .services-hero .container,
+    .service-detail .container,
+    .portfolio-projects .container,
+    .portfolio-capabilities .container,
+    .about-hero .container,
+    .about-introduction .container,
+    .about-specialties .container,
+    .about-skills .container,
+    .about-approach .container,
+    .contact-section .container {
+        padding: 0 16px !important;
+    }
+
+    /* Typography */
+    .hero h1,
+    .services-hero h1,
+    .portfolio-hero h1,
+    .about-hero h1,
+    .contact-hero h1 {
+        font-size: 1.9rem !important;
+        line-height: 1.25 !important;
+    }
+
+    .section-heading h2,
+    .service-detail h2,
+    .contact-info h2 {
+        font-size: 1.6rem !important;
+    }
+
+    /* Badges */
+    .hero-status,
+    .section-label,
+    .section-tag {
+        font-size: 0.7rem !important;
+        padding: 6px 12px !important;
+        margin-bottom: 16px !important;
+    }
+
+    /* Floating elements */
+    .process-number {
+        font-size: 1.8rem !important;
+        top: 12px !important;
+        right: 16px !important;
+    }
+
+    /* Footer */
+    .footer-main {
+        grid-template-columns: 1fr !important;
+        gap: 28px !important;
+    }
+
+    .footer-bottom {
+        flex-direction: column !important;
+        text-align: center !important;
+    }
+
+    .footer-socials a {
+        width: 36px !important;
+        height: 36px !important;
+    }
+}

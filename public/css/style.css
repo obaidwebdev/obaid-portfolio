@@ -954,7 +954,6 @@ body {
 
     .service-card {
         padding: 24px 22px;
-        flex-direction: row;
         align-items: flex-start;
         gap: 16px;
         text-align: left;
