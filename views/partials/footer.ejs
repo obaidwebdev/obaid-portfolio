@@ -1,5 +1,117 @@
-<footer>
-    &copy; Copyright by - <a href="/">Obaid Portfolio</a>
+<footer class="site-footer">
+    <div class="container">
+
+        <div class="footer-main">
+
+            <!-- Brand -->
+            <div class="footer-brand">
+                <a href="index" class="footer-logo">
+                    Obaid<span>.</span>
+                </a>
+
+                <p>
+                    Full-Stack Developer building modern websites,
+                    applications, custom software, and AI-powered
+                    digital solutions.
+                </p>
+
+                <div class="footer-socials">
+                    <a href="#" aria-label="GitHub">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="index">Home</a></li>
+                    <li><a href="services">Services</a></li>
+                    <li><a href="portfolio">Portfolio</a></li>
+                    <li><a href="about">About Me</a></li>
+                    <li><a href="contact">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="footer-links">
+                <h3>My Services</h3>
+
+                <ul>
+                    <li><a href="services">Web Development</a></li>
+                    <li><a href="services">App Development</a></li>
+                    <li><a href="services">Software Development</a></li>
+                    <li><a href="services">AI Solutions</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-contact">
+                <h3>Get In Touch</h3>
+
+                <ul>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <a href="mailto:mobaidwebdeveloper@gmail.com">
+                            mobaidwebdeveloper@gmail.com
+                        </a>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <a href="tel:03107454676">
+                            03107454676
+                        </a>
+                    </li>
+
+                    <li>
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <a href="https://wa.me/923107454676" target="_blank" rel="noopener noreferrer">
+                            Chat on WhatsApp
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="current-year"></span> Obaid.
+                All rights reserved.
+            </p>
+
+            <p>
+                Designed & Developed with
+                <i class="fa-solid fa-heart"></i>
+                by Obaid.
+            </p>
+
+        </div>
+
+    </div>
 </footer>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4834863849486325"
-    crossorigin="anonymous"></script>
+
+<script>
+    document.getElementById("current-year").textContent =
+        new Date().getFullYear();
+</script>
+</body>
+
+</html>

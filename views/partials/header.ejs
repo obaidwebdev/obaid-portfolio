@@ -1,15 +1,107 @@
-<header>
-    <a href="/" class="heading">Obaid Portfolio</a>
-    <nav>
-        <%- include('menu') %> 
-    </nav>
-    <input id="open_menu" type="checkbox" hidden>
-    <label for="open_menu" class="menu_btn" hidden>
-        <span></span>
-        <span></span>
-        <span></span>
-    </label>
-    <div class="menu" hidden>
-        <%- include('menu') %> 
-    </div>
-</header>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Top Full-Stack Web Developer in Karachi, Pakistan. Building scalable web solutions (PHP, Node.js, AI) and driving digital growth for clients worldwide." />
+    <meta name="keywords"
+        content="Full-Stack Developer, Web Development, Backend Development, PHP, Node.js, SEO, Software Engineering, AI, Designing, Video Editing, Social Media Marketing, Content Writing, Database Management, Cloud Deployment, RESTful APIs" />
+    <meta property="og:site_name" content="Obaid Portfolio">
+    <meta name="google-site-verification" content="eUjBJn7-np8JNZkDfYmx-bzScYzn8cjADj59uYjriXA" />
+    <meta name="google-adsense-account" content="ca-pub-4834863849486325">
+    <title>Obaid Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/css/menuPopup.css">
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/services.css">
+    <link rel="stylesheet" href="/css/portfolio.css">
+    <link rel="stylesheet" href="/css/about.css">
+    <link rel="stylesheet" href="/css/contact.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+</head>
+
+<body>
+
+
+    <header class="site-header">
+        <div class="container">
+
+            <!-- Logo -->
+            <a href="/" class="logo">
+                Obaid<span>.</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="navigation">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/services">Services</a></li>
+                    <li><a href="/portfolio">Portfolio</a></li>
+                    <li><a href="/about">About</a></li>
+                    <li><a href="/contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Header CTA -->
+            <a href="/contact" class="header-btn">
+                Let's Talk <span>↗</span>
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false"
+                aria-controls="mobileNavigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+        </div>
+
+        <!-- Mobile Navigation -->
+        <nav class="mobile-navigation" id="mobileNavigation" hidden>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/services">Services</a></li>
+                <li><a href="/portfolio">Portfolio</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+
+            <a href="/contact" class="mobile-cta">
+                Let's Talk ↗
+            </a>
+        </nav>
+    </header>
+
+    <script>
+        const menuToggle = document.getElementById("menuToggle");
+        const mobileNavigation = document.getElementById("mobileNavigation");
+
+        menuToggle.addEventListener("click", () => {
+            const isOpen = menuToggle.getAttribute("aria-expanded") === "true";
+
+            menuToggle.setAttribute("aria-expanded", !isOpen);
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Open navigation menu" : "Close navigation menu"
+            );
+
+            mobileNavigation.hidden = isOpen;
+        });
+
+        mobileNavigation.querySelectorAll("a").forEach(link => {
+            link.addEventListener("click", () => {
+                mobileNavigation.hidden = true;
+                menuToggle.setAttribute("aria-expanded", "false");
+                menuToggle.setAttribute("aria-label", "Open navigation menu");
+            });
+        });
+    </script>

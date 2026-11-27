@@ -42,8 +42,20 @@ routes.get('/', (req, res) => {
     res.render('index', { page: "home", pages: pages, skillImages: skillImages() });
 })
 
+routes.get('/services', (req, res) => {
+    res.render('services', { page: "Services", pages: pages, skillImages: skillImages() });
+})
+
+routes.get('/portfolio', (req, res) => {
+    res.render('portfolio', { page: "Portfolio", pages: pages, skillImages: skillImages() });
+})
+
 routes.get('/about', (req, res) => {
-    res.render('index', { page: "about", pages: pages });
+    res.render('about', { page: "about", pages: pages, skillImages: skillImages() });
+})
+
+routes.get('/contact', (req, res) => {
+    res.render('contact', { page: "contact", pages: pages, skillImages: skillImages() });
 })
 
 routes.get('/skills', (req, res) => {

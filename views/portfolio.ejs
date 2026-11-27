@@ -1,0 +1,345 @@
+<%- include("./partials/header") %>
+
+<main>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero">
+        <div class="container">
+
+            <span class="section-label">MY PORTFOLIO</span>
+
+            <h1>Turning Ideas Into Digital Experiences.</h1>
+
+            <p>
+                Explore my selected projects across web development,
+                applications, custom software, and AI-powered solutions.
+                Every project represents a practical approach to solving
+                digital challenges.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">
+                    Explore Projects
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+
+                <a href="contact" class="btn btn-secondary">
+                    Start a Project
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Portfolio Projects -->
+    <section class="portfolio-projects" id="projects">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label">SELECTED WORK</span>
+
+                <h2>Projects I've Worked On.</h2>
+
+                <p>
+                    A collection of digital experiences built with
+                    creativity, functionality, and attention to detail.
+                </p>
+            </div>
+
+
+            <!-- Project Filters -->
+            <div class="project-filters" aria-label="Project categories">
+
+                <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">
+                    All Projects
+                </button>
+
+                <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">
+                    Web Development
+                </button>
+
+                <button class="filter-btn" type="button" data-filter="app" aria-pressed="false">
+                    App Development
+                </button>
+
+                <button class="filter-btn" type="button" data-filter="software" aria-pressed="false">
+                    Software
+                </button>
+
+                <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">
+                    AI Solutions
+                </button>
+
+            </div>
+
+
+            <!-- Projects Grid -->
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <article class="project-card" data-category="web">
+
+                    <div class="project-image">
+                        <img src="/images/project-1.jpg" alt="Modern business website project preview" loading="lazy">
+
+                        <span class="project-category">Web Development</span>
+                    </div>
+
+                    <div class="project-content">
+
+                        <div class="project-meta">
+                            <span>Website</span>
+                            <span>Responsive Design</span>
+                        </div>
+
+                        <h3>Business Website</h3>
+
+                        <p>
+                            A modern business website concept designed
+                            to establish a professional online presence
+                            and deliver a smooth browsing experience.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a href="#" class="project-link">
+                            View Project
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- Project 2 -->
+                <article class="project-card" data-category="web">
+
+                    <div class="project-image">
+                        <img src="/images/project-2.jpg" alt="Real estate platform project preview" loading="lazy">
+
+                        <span class="project-category">Web Application</span>
+                    </div>
+
+                    <div class="project-content">
+
+                        <div class="project-meta">
+                            <span>Full-Stack</span>
+                            <span>Real Estate</span>
+                        </div>
+
+                        <h3>Real Estate Platform</h3>
+
+                        <p>
+                            A property platform concept featuring
+                            property listings, search functionality,
+                            and detailed property information.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>Frontend</span>
+                            <span>Backend</span>
+                            <span>Database</span>
+                        </div>
+
+                        <a href="#" class="project-link">
+                            View Project
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- Project 3 -->
+                <article class="project-card" data-category="ai">
+
+                    <div class="project-image">
+                        <img src="/images/project-3.jpg" alt="AI chatbot application project preview" loading="lazy">
+
+                        <span class="project-category">AI Solutions</span>
+                    </div>
+
+                    <div class="project-content">
+
+                        <div class="project-meta">
+                            <span>AI Application</span>
+                            <span>Automation</span>
+                        </div>
+
+                        <h3>AI Chatbot Application</h3>
+
+                        <p>
+                            An AI chatbot application concept designed
+                            to support intelligent conversations,
+                            answer questions, and simplify interactions.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>AI Integration</span>
+                            <span>API</span>
+                            <span>JavaScript</span>
+                        </div>
+
+                        <a href="#" class="project-link">
+                            View Project
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+
+                    </div>
+                </article>
+
+
+                <!-- Add more real projects here -->
+
+            </div>
+
+            <div class="portfolio-note">
+                <p>
+                    More projects and experiments will be added
+                    as the portfolio grows.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- What I Build -->
+    <section class="portfolio-capabilities">
+        <div class="container">
+
+            <div class="section-heading">
+                <span class="section-label">AREAS OF DEVELOPMENT</span>
+
+                <h2>Different Ideas. Different Solutions.</h2>
+
+                <p>
+                    I work across multiple areas of software and
+                    digital product development.
+                </p>
+            </div>
+
+            <div class="capabilities-grid">
+
+                <div class="capability-card">
+                    <i class="fa-solid fa-globe"></i>
+                    <h3>Web Experiences</h3>
+                    <p>
+                        Business websites, portfolios, e-commerce,
+                        and custom web applications.
+                    </p>
+                </div>
+
+                <div class="capability-card">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <h3>Mobile Applications</h3>
+                    <p>
+                        Mobile app experiences designed for
+                        usability and everyday functionality.
+                    </p>
+                </div>
+
+                <div class="capability-card">
+                    <i class="fa-solid fa-desktop"></i>
+                    <h3>Custom Software</h3>
+                    <p>
+                        Desktop applications, business tools,
+                        and tailored software solutions.
+                    </p>
+                </div>
+
+                <div class="capability-card">
+                    <i class="fa-solid fa-brain"></i>
+                    <h3>AI-Powered Products</h3>
+                    <p>
+                        Intelligent chatbots, AI integrations,
+                        and automation applications.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Portfolio CTA -->
+    <section class="contact-cta">
+        <div class="container">
+
+            <div class="cta-content">
+
+                <span class="section-label">HAVE AN IDEA?</span>
+
+                <h2>Your Project Could Be the Next One.</h2>
+
+                <p>
+                    Have a website, application, software idea,
+                    or AI project in mind? Let's discuss your
+                    requirements and bring your idea to life.
+                </p>
+
+                <div class="cta-actions">
+
+                    <a href="contact" class="btn btn-primary">
+                        Let's Discuss Your Project
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="services" class="btn btn-secondary">
+                        Explore My Services
+                        <i class="fa-solid fa-layer-group"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+
+<!-- Project Filtering -->
+<script>
+    const filterButtons = document.querySelectorAll(".filter-btn");
+    const projectCards = document.querySelectorAll(".project-card");
+
+    filterButtons.forEach(button => {
+        button.addEventListener("click", () => {
+
+            const selectedFilter = button.dataset.filter;
+
+            filterButtons.forEach(btn => {
+                btn.classList.remove("active");
+                btn.setAttribute("aria-pressed", "false");
+            });
+
+            button.classList.add("active");
+            button.setAttribute("aria-pressed", "true");
+
+            projectCards.forEach(card => {
+
+                const category = card.dataset.category;
+
+                if (selectedFilter === "all" ||
+                    category === selectedFilter) {
+                    card.hidden = false;
+                } else {
+                    card.hidden = true;
+                }
+
+            });
+
+        });
+    });
+</script>
+
+<%- include("./partials/footer") %>

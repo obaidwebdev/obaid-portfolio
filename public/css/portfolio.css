@@ -1,0 +1,662 @@
+/* ============================================
+   PORTFOLIO HERO SECTION - DARK THEME
+   ============================================ */
+.portfolio-hero {
+    position: relative;
+    width: 100%;
+    padding: 130px 0 100px;
+    background: #062921;
+    text-align: center;
+    overflow: hidden;
+}
+
+.portfolio-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(16, 185, 129, 0.15) 1.4px, transparent 1.4px);
+    background-size: 28px 28px;
+    mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, #000 40%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 80% 70% at 50% 50%, #000 40%, transparent 100%);
+    z-index: 0;
+}
+
+.portfolio-hero .container {
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.portfolio-hero .section-label {
+    display: inline-block;
+    padding: 8px 18px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: #34d399;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(52, 211, 153, 0.3);
+    border-radius: 100px;
+    margin-bottom: 24px;
+}
+
+.portfolio-hero h1 {
+    font-size: clamp(2.4rem, 5vw, 4rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -1.5px;
+    color: #ffffff;
+    margin-bottom: 24px;
+}
+
+.portfolio-hero p {
+    font-size: 1.1rem;
+    line-height: 1.75;
+    color: #cbd5e1;
+    margin: 0 auto 40px;
+    max-width: 680px;
+}
+
+.portfolio-hero .hero-actions {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+/* Reuse Hero Buttons */
+.portfolio-hero .btn-primary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 36px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: #ffffff;
+    border-radius: 100px;
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    box-shadow: 0 6px 20px rgba(16, 185, 129, 0.35);
+    transition: all 0.35s ease;
+}
+
+.portfolio-hero .btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(16, 185, 129, 0.45);
+}
+
+.portfolio-hero .btn-secondary {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 16px 36px;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: #ffffff;
+    border-radius: 100px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1.5px solid rgba(255, 255, 255, 0.2);
+    transition: all 0.35s ease;
+}
+
+.portfolio-hero .btn-secondary:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #34d399;
+    color: #34d399;
+    transform: translateY(-3px);
+}
+
+
+/* ============================================
+   PORTFOLIO PROJECTS SECTION - LIGHT THEME
+   ============================================ */
+.portfolio-projects {
+    position: relative;
+    width: 100%;
+    padding: 110px 0;
+    background: #f4f9f6;
+    overflow: hidden;
+}
+
+.portfolio-projects::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(16, 185, 129, 0.14) 1.2px, transparent 1.2px);
+    background-size: 28px 28px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 50%, #000 30%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 50%, #000 30%, transparent 100%);
+    z-index: 0;
+}
+
+.portfolio-projects .container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.portfolio-projects .section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 48px;
+}
+
+.portfolio-projects .section-label {
+    color: #059669;
+    background: #ffffff;
+    border: 1px solid rgba(16, 185, 129, 0.25);
+    padding: 8px 18px;
+    border-radius: 100px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.portfolio-projects .section-heading h2 {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    color: #0f172a;
+    margin-bottom: 18px;
+}
+
+.portfolio-projects .section-heading p {
+    color: #475569;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* ===== Filter Buttons ===== */
+.project-filters {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 56px;
+}
+
+.filter-btn {
+    padding: 10px 24px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    font-family: inherit;
+    color: #475569;
+    background: #ffffff;
+    border: 1px solid rgba(16, 185, 129, 0.2);
+    border-radius: 100px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(16, 185, 129, 0.05);
+}
+
+.filter-btn:hover {
+    background: #f0fdf4;
+    color: #059669;
+    border-color: rgba(16, 185, 129, 0.4);
+}
+
+.filter-btn.active {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: #ffffff;
+    border-color: transparent;
+    box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3);
+}
+
+/* ===== Projects Grid ===== */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.project-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(14px) saturate(160%);
+    border: 1px solid rgba(255, 255, 255, 0.9);
+    border-radius: 24px;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    box-shadow: 0 4px 6px rgba(16, 185, 129, 0.03), 0 12px 32px rgba(16, 185, 129, 0.08);
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    background: #ffffff;
+    border-color: rgba(16, 185, 129, 0.3);
+    box-shadow: 0 24px 48px rgba(16, 185, 129, 0.15);
+}
+
+/* ===== Project Image ===== */
+.project-image {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.06);
+}
+
+.project-category {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    padding: 6px 14px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #ffffff;
+    background: rgba(6, 41, 33, 0.8);
+    backdrop-filter: blur(4px);
+    border-radius: 100px;
+    z-index: 2;
+}
+
+/* ===== Project Content ===== */
+.project-content {
+    padding: 28px 26px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.project-meta {
+    display: flex;
+    gap: 12px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #64748b;
+    margin-bottom: 14px;
+}
+
+.project-meta span {
+    display: flex;
+    align-items: center;
+}
+
+.project-meta span:not(:last-child)::after {
+    content: '•';
+    margin-left: 12px;
+    color: #cbd5e1;
+}
+
+.project-content h3 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 12px;
+    transition: color 0.3s ease;
+}
+
+.project-card:hover .project-content h3 {
+    color: #059669;
+}
+
+.project-content p {
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: #475569;
+    margin-bottom: 24px;
+    flex-grow: 1;
+}
+
+/* ===== Tech Tags ===== */
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.project-tech span {
+    padding: 5px 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #059669;
+    background: rgba(16, 185, 129, 0.1);
+    border-radius: 100px;
+}
+
+/* ===== Project Link ===== */
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    text-decoration: none;
+    color: #059669;
+    transition: all 0.3s ease;
+    margin-top: auto;
+}
+
+.project-link i {
+    font-size: 0.85rem;
+    transition: transform 0.3s ease;
+}
+
+.project-link:hover {
+    color: #0f172a;
+}
+
+.project-link:hover i {
+    transform: translate(3px, -3px);
+}
+
+/* ===== Portfolio Note ===== */
+.portfolio-note {
+    text-align: center;
+    padding-top: 20px;
+}
+
+.portfolio-note p {
+    font-size: 0.95rem;
+    color: #64748b;
+    font-style: italic;
+}
+
+
+/* ============================================
+   PORTFOLIO CAPABILITIES - DARK THEME
+   ============================================ */
+.portfolio-capabilities {
+    position: relative;
+    width: 100%;
+    padding: 110px 0;
+    background: #062921;
+    overflow: hidden;
+}
+
+.portfolio-capabilities::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(rgba(16, 185, 129, 0.15) 1.2px, transparent 1.2px);
+    background-size: 28px 28px;
+    mask-image: radial-gradient(ellipse 60% 60% at 50% 50%, #000 30%, transparent 100%);
+    -webkit-mask-image: radial-gradient(ellipse 60% 60% at 50% 50%, #000 30%, transparent 100%);
+    z-index: 0;
+}
+
+.portfolio-capabilities .container {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+}
+
+.portfolio-capabilities .section-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 64px;
+}
+
+.portfolio-capabilities .section-label {
+    color: #34d399;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(52, 211, 153, 0.3);
+    padding: 8px 18px;
+    border-radius: 100px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.portfolio-capabilities .section-heading h2 {
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    color: #ffffff;
+    margin-bottom: 18px;
+}
+
+.portfolio-capabilities .section-heading p {
+    color: #cbd5e1;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+.capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.capability-card {
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(14px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 24px;
+    padding: 36px 28px;
+    text-align: center;
+    transition: all 0.4s ease;
+}
+
+.capability-card:hover {
+    background: rgba(255, 255, 255, 0.06);
+    transform: translateY(-6px);
+    border-color: rgba(52, 211, 153, 0.3);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.3);
+}
+
+.capability-card i {
+    font-size: 2.2rem;
+    color: #34d399;
+    margin-bottom: 20px;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.capability-card:hover i {
+    transform: scale(1.15) translateY(-2px);
+}
+
+.capability-card h3 {
+    color: #ffffff;
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.capability-card p {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    line-height: 1.65;
+}
+
+
+/* ============================================
+   PORTFOLIO CTA - LIGHT THEME
+   (Contact CTA classes reuse ho rahi hain 
+   but humne isko light force kar diya hai)
+   ============================================ */
+.portfolio-projects+.contact-cta {
+    background: #f4f9f6 !important;
+    padding-top: 110px;
+}
+
+.portfolio-projects+.contact-cta .cta-content {
+    background: rgba(255, 255, 255, 0.75) !important;
+    border: 1px solid rgba(255, 255, 255, 0.9) !important;
+    box-shadow: 0 12px 32px rgba(16, 185, 129, 0.08), 0 32px 64px rgba(16, 185, 129, 0.12) !important;
+}
+
+.portfolio-projects+.contact-cta .section-label {
+    color: #059669 !important;
+    background: #ffffff !important;
+    border: 1px solid rgba(16, 185, 129, 0.25) !important;
+}
+
+.portfolio-projects+.contact-cta h2 {
+    color: #0f172a !important;
+}
+
+.portfolio-projects+.contact-cta p {
+    color: #475569 !important;
+}
+
+.portfolio-projects+.contact-cta .btn-secondary {
+    color: #0f172a !important;
+    background: #ffffff !important;
+    border: 1.5px solid rgba(16, 185, 129, 0.3) !important;
+}
+
+.portfolio-projects+.contact-cta .btn-secondary:hover {
+    background: #f0fdf4 !important;
+    color: #059669 !important;
+    border-color: #10b981 !important;
+}
+
+
+/* ============================================
+   RESPONSIVE (Portfolio Page)
+   ============================================ */
+@media (max-width: 1024px) {
+    .portfolio-hero {
+        padding: 100px 0 80px;
+    }
+
+    .portfolio-projects {
+        padding: 80px 0;
+    }
+
+    .portfolio-capabilities {
+        padding: 90px 0;
+    }
+
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .capabilities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .portfolio-hero {
+        padding: 80px 0 60px;
+    }
+
+    .portfolio-hero .container {
+        padding: 0 24px;
+    }
+
+    .portfolio-hero h1 {
+        letter-spacing: -0.8px;
+        font-size: 2.2rem;
+    }
+
+    .portfolio-hero p {
+        font-size: 1rem;
+    }
+
+    .portfolio-projects {
+        padding: 60px 0;
+    }
+
+    .portfolio-projects .container {
+        padding: 0 24px;
+    }
+
+    .portfolio-projects .section-heading {
+        margin-bottom: 40px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .project-card {
+        border-radius: 20px;
+    }
+
+    .project-filters {
+        gap: 8px;
+        margin-bottom: 40px;
+    }
+
+    .filter-btn {
+        padding: 8px 16px;
+        font-size: 0.85rem;
+    }
+
+    .portfolio-capabilities {
+        padding: 70px 0;
+    }
+
+    .portfolio-capabilities .container {
+        padding: 0 24px;
+    }
+
+    .capabilities-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .capability-card {
+        padding: 30px 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    .portfolio-hero .hero-actions {
+        flex-direction: column;
+    }
+
+    .portfolio-hero .btn-primary,
+    .portfolio-hero .btn-secondary {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .portfolio-hero h1 {
+        font-size: 1.9rem;
+    }
+
+    .portfolio-projects .container {
+        padding: 0 20px;
+    }
+
+    .portfolio-projects .section-heading h2 {
+        font-size: 1.75rem;
+    }
+
+    .portfolio-capabilities .section-heading h2 {
+        font-size: 1.75rem;
+    }
+
+    .project-content {
+        padding: 24px 20px;
+    }
+
+    .project-meta {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .project-meta span:not(:last-child)::after {
+        display: none;
+    }
+}
