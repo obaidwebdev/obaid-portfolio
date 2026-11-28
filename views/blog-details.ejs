@@ -1,0 +1,95 @@
+
+<%- include("./partials/header") %>
+
+<main class="blog-details-page">
+
+    <% if (error || !post) { %>
+
+        <section class="blogs-empty">
+            <div class="container">
+                <i class="fa-solid fa-circle-exclamation"></i>
+                <h2>Article Not Found</h2>
+                <p><%= error || "This article is not available." %></p>
+                <a href="/blogs" class="btn">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Blogs
+                </a>
+            </div>
+        </section>
+
+    <% } else { %>
+
+        <!-- Article Header -->
+        <section class="blog-details-hero">
+            <div class="container">
+
+                <a href="/blogs" class="blog-back-link">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Articles
+                </a>
+
+                <div class="blog-details-meta">
+
+                    <% if (post.labels.length > 0) { %>
+                        <span class="blog-category">
+                            <%= post.labels[0] %>
+                        </span>
+                    <% } %>
+
+                    <span>
+                        <i class="fa-regular fa-calendar"></i>
+                        <%= post.date %>
+                    </span>
+
+                </div>
+
+                <h1><%= post.title %></h1>
+
+                <p class="blog-details-excerpt">
+                    <%= post.excerpt %>
+                </p>
+
+            </div>
+        </section>
+
+
+        <!-- Featured Image -->
+        <% if (post.image) { %>
+
+            <section class="blog-details-cover">
+                <div class="container">
+                    <img
+                        src="<%= post.image %>"
+                        alt="<%= post.title %>"
+                    >
+                </div>
+            </section>
+
+        <% } %>
+
+
+        <!-- Full Article -->
+        <section class="blog-details-content">
+            <div class="container">
+
+                <article class="blog-article">
+
+                    <%- post.content %>
+
+                </article>
+
+                <div class="blog-details-footer">
+                    <a href="/blogs" class="btn">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        Back to All Articles
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    <% } %>
+
+</main>
+
+<%- include("./partials/footer") %>

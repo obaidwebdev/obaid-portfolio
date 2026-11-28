@@ -1,19 +1,25 @@
-const express = require('express');
+require("dotenv").config();
+
+const express = require("express");
+const path = require("path");
+
 const app = express();
-const port = 3000;;
-const path = require('path');
-const routes = require('./routes');
+const port = process.env.PORT || 3000;
 
-app.use(express.static(path.join(__dirname, 'public')));
-app.use('/database', express.static(path.join(__dirname, 'database')));
+const routes = require("./routes");
+const blogsRouter = require("./routes/blogs");
 
-app.set('view engine', 'ejs');
-app.set('views', path.join(__dirname, 'views'));
+app.use(express.static(path.join(__dirname, "public")));
+app.use("/database", express.static(path.join(__dirname, "database")));
 
-app.use('/',routes);
+app.set("view engine", "ejs");
+app.set("views", path.join(__dirname, "views"));
 
-app.listen(port,() => {
-    console.log(`Example app listening on port ${port}`);
+app.use("/blogs", blogsRouter);
+app.use("/", routes);
+
+app.listen(port, () => {
+    console.log(`Server running at http://localhost:${port}`);
 });
 
 module.exports = app;

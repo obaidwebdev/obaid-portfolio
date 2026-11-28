@@ -4,7 +4,7 @@
 .contact-hero {
     position: relative;
     width: 100%;
-    padding: 120px 0 80px;
+    padding: 120px 0 50px;
     background: #062921;
     text-align: center;
     overflow: hidden;
@@ -69,7 +69,7 @@
 .contact-section {
     position: relative;
     width: 100%;
-    padding: 100px 0;
+    padding: 50px 0;
     background: #f4f9f6;
     overflow: hidden;
 }
@@ -376,7 +376,7 @@
    ============================================ */
 .contact-page .contact-cta {
     position: relative;
-    padding: 90px 0;
+    padding: 50px 0;
     background: #062921 !important;
     text-align: center;
     overflow: hidden;

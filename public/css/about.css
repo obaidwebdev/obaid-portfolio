@@ -4,7 +4,7 @@
 .about-hero {
     position: relative;
     width: 100%;
-    padding: 130px 0 100px;
+    padding: 130px 0 50px;
     background: #062921;
     text-align: center;
     overflow: hidden;
@@ -87,7 +87,7 @@
 .about-introduction {
     position: relative;
     width: 100%;
-    padding: 100px 0;
+    padding: 50px 0;
     background: #f4f9f6;
     overflow: hidden;
 }
@@ -163,7 +163,7 @@
 .about-specialties {
     position: relative;
     width: 100%;
-    padding: 110px 0;
+    padding: 50px 0;
     background: #062921;
     overflow: hidden;
 }
@@ -273,7 +273,7 @@
 .about-skills {
     position: relative;
     width: 100%;
-    padding: 110px 0;
+    padding: 50px 0;
     background: #f4f9f6;
     overflow: hidden;
 }
@@ -396,7 +396,7 @@
 .about-approach {
     position: relative;
     width: 100%;
-    padding: 110px 0;
+    padding: 50px 0;
     background: #062921;
     overflow: hidden;
 }
@@ -507,7 +507,7 @@
    ============================================ */
 .about-approach+.contact-cta {
     background: #f4f9f6 !important;
-    padding: 110px 0;
+    padding: 50px 0;
 }
 
 .about-approach+.contact-cta .cta-content {

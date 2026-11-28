@@ -1,0 +1,314 @@
+
+<%- include("./partials/header") %>
+
+<main class="blogs-page">
+
+    <!-- Blogs Hero -->
+    <section class="blogs-hero">
+        <div class="container">
+
+            <span class="section-label">MY BLOG</span>
+
+            <h1 class="section-heading">
+                Insights, Ideas & <span>Articles</span>
+            </h1>
+
+            <p>
+                Explore articles, tutorials, development insights
+                and the latest technology updates.
+            </p>
+
+        </div>
+    </section>
+
+
+    <!-- Blog Categories -->
+    <section class="blog-categories">
+        <div class="container">
+
+            <div class="categories-list">
+
+                <a
+                    href="/blogs"
+                    class="<%= !selectedLabel ? 'active' : '' %>"
+                >
+                    All Posts
+                </a>
+
+                <% categories.forEach(category => { %>
+
+                    <a
+                        href="/blogs?label=<%= encodeURIComponent(category) %>"
+                        class="<%= selectedLabel.toLowerCase() === category.toLowerCase() ? 'active' : '' %>"
+                    >
+                        <%= category %>
+                    </a>
+
+                <% }) %>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Featured Blog -->
+    <% if (featuredPost) { %>
+
+        <section class="featured-blog">
+            <div class="container">
+
+                <div class="featured-blog-content">
+
+                    <div class="featured-blog-image">
+
+                        <% if (featuredPost.image) { %>
+
+                            <img
+                                src="<%= featuredPost.image %>"
+                                alt="<%= featuredPost.title %>"
+                                loading="lazy"
+                            >
+
+                        <% } else { %>
+
+                            <div class="blog-image-placeholder">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+
+                        <% } %>
+
+                    </div>
+
+
+                    <div class="featured-blog-info">
+
+                        <span class="featured-label">
+                            FEATURED ARTICLE
+                        </span>
+
+                        <% if (featuredPost.labels.length > 0) { %>
+
+                            <span class="blog-category">
+                                <%= featuredPost.labels[0] %>
+                            </span>
+
+                        <% } %>
+
+                        <h2>
+                            <%= featuredPost.title %>
+                        </h2>
+
+                        <p>
+                            <%= featuredPost.excerpt %>
+                        </p>
+
+                        <div class="blog-meta">
+
+                            <span>
+                                <i class="fa-regular fa-calendar"></i>
+                                <%= featuredPost.date %>
+                            </span>
+
+                        </div>
+
+                        <a
+href="/blogs/<%= encodeURIComponent(featuredPost.id) %>"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="btn"
+                        >
+                            Read Article
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+    <% } %>
+
+
+    <!-- Latest Blogs -->
+    <section class="latest-blogs">
+        <div class="container">
+
+            <div class="latest-blogs-header">
+
+                <div>
+
+                    <span class="section-label">
+                        EXPLORE ARTICLES
+                    </span>
+
+                    <h2 class="section-heading">
+                        <%= selectedLabel || "Latest Articles" %>
+                    </h2>
+
+                </div>
+
+                <span class="blogs-count">
+                    <%= latestPosts.length %> Articles
+                </span>
+
+            </div>
+
+
+            <!-- API Error -->
+            <% if (error) { %>
+
+                <div class="blogs-error">
+
+                    <i class="fa-solid fa-circle-exclamation"></i>
+
+                    <p>
+                        <%= error %>
+                    </p>
+
+                </div>
+
+
+            <!-- Latest Posts -->
+            <% } else if (latestPosts.length > 0) { %>
+
+                <div class="blogs-grid">
+
+                    <% latestPosts.forEach(post => { %>
+
+                        <article class="blog-card">
+
+                            <!-- Blog Image -->
+                            <a
+                                href="/blogs/<%= encodeURIComponent(post.id) %>"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="blog-card-image"
+                            >
+
+                                <% if (post.image) { %>
+
+                                    <img
+                                        src="<%= post.image %>"
+                                        alt="<%= post.title %>"
+                                        loading="lazy"
+                                    >
+
+                                <% } else { %>
+
+                                    <div class="blog-image-placeholder">
+                                        <i class="fa-solid fa-code"></i>
+                                    </div>
+
+                                <% } %>
+
+                            </a>
+
+
+                            <!-- Blog Content -->
+                            <div class="blog-card-content">
+
+                                <% if (post.labels.length > 0) { %>
+
+                                    <span class="blog-category">
+                                        <%= post.labels[0] %>
+                                    </span>
+
+                                <% } %>
+
+
+                                <h3>
+
+                                    <a
+                                        href="<%= post.url %>"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        <%= post.title %>
+                                    </a>
+
+                                </h3>
+
+
+                                <p>
+                                    <%= post.excerpt %>
+                                </p>
+
+
+                                <!-- Blog Footer -->
+                                <div class="blog-card-footer">
+
+                                    <span class="blog-date">
+
+                                        <i class="fa-regular fa-calendar"></i>
+
+                                        <%= post.date %>
+
+                                    </span>
+
+
+                                    <a
+                                        href="<%= post.url %>"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        aria-label="Read <%= post.title %>"
+                                    >
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+                        </article>
+
+                    <% }) %>
+
+                </div>
+
+
+            <!-- No Posts Available -->
+            <% } else if (!featuredPost) { %>
+
+                <div class="blogs-empty">
+
+                    <i class="fa-regular fa-newspaper"></i>
+
+                    <h3>
+                        No Articles Found
+                    </h3>
+
+                    <p>
+                        There are no published articles in this category yet.
+                    </p>
+
+                </div>
+
+
+            <!-- Only Featured Article Exists -->
+            <% } else { %>
+
+                <div class="blogs-empty">
+
+                    <i class="fa-regular fa-newspaper"></i>
+
+                    <h3>
+                        More Articles Coming Soon
+                    </h3>
+
+                    <p>
+                        Stay tuned for more articles and development insights.
+                    </p>
+
+                </div>
+
+            <% } %>
+
+        </div>
+    </section>
+
+</main>
+
+<%- include("./partials/footer") %>

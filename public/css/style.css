@@ -261,7 +261,7 @@ body {
 .hero {
     position: relative;
     width: 100%;
-    padding: 130px 0 150px;
+    padding: 130px 0 50px;
     /* Dark theme background: Deep Emerald/Slate */
     background: #062921;
     overflow: hidden;
@@ -504,7 +504,7 @@ body {
 .services-overview {
     position: relative;
     width: 100%;
-    padding: 100px 0;
+    padding: 50px 0;
     background: #f4f9f6;
     /* Light background */
     overflow: hidden;
@@ -1075,7 +1075,7 @@ body {
 .featured-work {
     position: relative;
     width: 100%;
-    padding: 110px 0;
+    padding: 50px 0;
     background: #062921;
     /* Dark emerald background */
     overflow: hidden;
@@ -1237,7 +1237,7 @@ body {
     font-size: 0.72rem;
     font-weight: 600;
     letter-spacing: 0.5px;
-    color: #34d399;
+    color: #059669;
     background: rgba(16, 185, 129, 0.1);
     border: 1px solid rgba(52, 211, 153, 0.2);
     border-radius: 100px;
@@ -1428,7 +1428,7 @@ body {
 .development-process {
     position: relative;
     width: 100%;
-    padding: 110px 0;
+    padding: 50px 0;
     background: #f4f9f6;
     /* Light background */
     overflow: hidden;
@@ -1738,7 +1738,7 @@ body {
 .why-work {
     position: relative;
     width: 100%;
-    padding: 110px 0;
+    padding: 50px 0;
     background: #062921;
     /* Dark emerald background */
     overflow: hidden;
@@ -2022,7 +2022,7 @@ body {
 .contact-cta {
     position: relative;
     width: 100%;
-    padding: 120px 0;
+    padding: 50px 0;
     background: #f4f9f6;
     /* Light background */
     overflow: hidden;
