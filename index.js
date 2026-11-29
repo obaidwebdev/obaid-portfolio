@@ -15,7 +15,7 @@ app.use("/database", express.static(path.join(__dirname, "database")));
 app.set("view engine", "ejs");
 app.set("views", path.join(__dirname, "views"));
 
-app.use("/blogs", blogsRouter);
+// app.use("/blogs", blogsRouter);
 app.use("/", routes);
 
 app.listen(port, () => {
