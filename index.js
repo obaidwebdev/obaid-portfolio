@@ -7,7 +7,7 @@ const app = express();
 const port = process.env.PORT || 3000;
 
 const routes = require("./routes");
-const blogsRouter = require("./routes/blogs");
+// const blogsRouter = require("./routes/blogs");
 
 app.use(express.static(path.join(__dirname, "public")));
 app.use("/database", express.static(path.join(__dirname, "database")));
