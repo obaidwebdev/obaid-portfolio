@@ -5,14 +5,56 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Top Full-Stack Web Developer in Karachi, Pakistan. Building scalable web solutions (PHP, Node.js, AI) and driving digital growth for clients worldwide." />
-    <meta name="keywords"
-        content="Full-Stack Developer, Web Development, Backend Development, PHP, Node.js, SEO, Software Engineering, AI, Designing, Video Editing, Social Media Marketing, Content Writing, Database Management, Cloud Deployment, RESTful APIs" />
-    <meta property="og:site_name" content="Obaid Portfolio">
+    <% const seo = typeof pageSeo !== 'undefined' ? pageSeo : { title: 'Obaid Portfolio | Full-Stack Web Developer in Karachi, Pakistan', description: 'Obaid Portfolio features modern websites, web applications, and custom digital solutions by a Karachi-based full-stack web developer.', path: '/' }; %>
+    <meta name="description" content="<%= seo.description %>" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <link rel="canonical" href="https://obaidp.vercel.app<%= seo.path %>" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Obaid Portfolio" />
+    <meta property="og:title" content="<%= seo.title %>" />
+    <meta property="og:description" content="<%= seo.description %>" />
+    <meta property="og:url" content="https://obaidp.vercel.app<%= seo.path %>" />
+    <meta property="og:image" content="https://obaidp.vercel.app/images/logo.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="<%= seo.title %>" />
+    <meta name="twitter:description" content="<%= seo.description %>" />
+    <% if (seo.path === '/') { %>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://obaidp.vercel.app/#website",
+          "url": "https://obaidp.vercel.app/",
+          "name": "Obaid Portfolio",
+          "description": "Obaid Portfolio features modern websites, web applications, and AI-powered digital solutions by a Karachi-based full-stack web developer.",
+          "publisher": { "@id": "https://obaidp.vercel.app/#organization" },
+          "inLanguage": "en"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://obaidp.vercel.app/#organization",
+          "name": "Obaid Portfolio",
+          "url": "https://obaidp.vercel.app/",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://obaidp.vercel.app/images/logo.png"
+          },
+          "description": "Full-stack web development, application development, software development, and AI solutions.",
+          "areaServed": {
+            "@type": "City",
+            "name": "Karachi"
+          },
+          "knowsAbout": ["Web development", "Application development", "Software development", "Artificial intelligence"]
+        }
+      ]
+    }
+    </script>
+    <% } %>
     <meta name="google-site-verification" content="eUjBJn7-np8JNZkDfYmx-bzScYzn8cjADj59uYjriXA" />
     <meta name="google-adsense-account" content="ca-pub-4834863849486325">
-    <title>Obaid Portfolio</title>
+    <title><%= seo.title %></title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +68,7 @@
     <link rel="stylesheet" href="/css/contact.css">
     <link rel="stylesheet" href="/css/responsive.css">
     <link rel="stylesheet" href="/css/blogs.css">
-    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
 
 </head>
 

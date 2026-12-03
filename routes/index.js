@@ -5,6 +5,20 @@ const path = require('path');
 const nodemailer = require('nodemailer');
 require('dotenv').config();
 const pages = ["about", "skills", "contact"];
+const seoByPath = {
+    "/": { title: "Obaid Portfolio | Full-Stack Web Developer in Karachi, Pakistan", description: "Obaid Portfolio features modern websites, web applications, and AI-powered digital solutions by a Karachi-based full-stack web developer.", path: "/" },
+    "/services": { title: "Web Development Services | Obaid Portfolio", description: "Explore web, app, software, and AI development services from Obaid Portfolio, based in Karachi, Pakistan.", path: "/services" },
+    "/portfolio": { title: "Web Development Projects | Obaid Portfolio", description: "View selected web development, application, software, and AI projects featured in Obaid Portfolio.", path: "/portfolio" },
+    "/about": { title: "About | Obaid Portfolio", description: "Learn about the experience and approach behind Obaid Portfolio's full-stack web development and digital solutions.", path: "/about" },
+    "/contact": { title: "Contact | Obaid Portfolio", description: "Contact Obaid Portfolio to discuss a website, web application, custom software, or AI project.", path: "/contact" },
+    "/skills": { title: "Development Skills | Obaid Portfolio", description: "Explore the web development skills featured in Obaid Portfolio, including frontend, backend, databases, and digital tools.", path: "/skills" },
+    "/cv": { title: "Developer CV | Obaid Portfolio", description: "View or download the developer CV featured in Obaid Portfolio, based in Karachi, Pakistan.", path: "/cv" }
+};
+
+routes.use((req, res, next) => {
+    res.locals.pageSeo = seoByPath[req.path] || { title: "Obaid Portfolio | Full-Stack Web Developer", description: "Explore Obaid Portfolio's web development projects and services from Karachi, Pakistan.", path: req.path };
+    next();
+});
 
 routes.use(express.urlencoded({ extended: true }));
 routes.use(express.json());

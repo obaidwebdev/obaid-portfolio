@@ -1,22 +1,10 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">  
-    <url>
-        <loc>https://obaid-portfolio-five.vercel.app/</loc>
-        <lastmod>2024-05-03T10:59:30+00:00</lastmod>
-    </url>
-    <url>
-        <loc>https://obaid-portfolio-five.vercel.app/about</loc>
-        <lastmod>2024-05-03T10:59:30+00:00</lastmod>
-    </url>
-    <url>
-        <loc>https://obaid-portfolio-five.vercel.app/skills</loc>
-        <lastmod>2024-05-03T10:59:30+00:00</lastmod>
-    </url>
-    <url>
-        <loc>https://obaid-portfolio-five.vercel.app/contact</loc>
-        <lastmod>2024-05-03T10:59:30+00:00</lastmod>
-    </url>
-    <url>
-        <loc>https://obaid-portfolio-five.vercel.app/cv</loc>
-        <lastmod>2024-05-03T10:59:30+00:00</lastmod>
-    </url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url><loc>https://obaidp.vercel.app/</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>https://obaidp.vercel.app/services</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>https://obaidp.vercel.app/portfolio</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>https://obaidp.vercel.app/about</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>https://obaidp.vercel.app/skills</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>https://obaidp.vercel.app/contact</loc><lastmod>2026-12-04</lastmod></url>
+    <url><loc>https://obaidp.vercel.app/cv</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>
